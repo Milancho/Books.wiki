@@ -81,7 +81,6 @@
       - Koraci koi se sprovode u multinacionalni kompanijama nece nimalo pomoci kompanija koja prelazi s preduzetnickom na profesionalni nacin vodenje.
         - Porodicnoj je komapaniji prvo potreban jasan kostur, jasna struktura i podela nadleznosti i vlasti. Kasnije ce docipracenje troskova pa planiranje.
     6. Hvali pred drugima, ali ne za svaku banalnost; kritikuj u cetiri oka, isklucivo u cetiri oka
----
 - Jos jedna velika razlika izmedzu osnivaca i naslednika. 
   - Osnivaci zive da bi radili, deca rade da bi zivela.
 - [54] Prioriteti dece su drugaciji i ona osim u poslu uzivaju i u drugim lepim stvarima koje zivot pruza.  
