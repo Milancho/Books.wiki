@@ -30,7 +30,7 @@
     - Osnivace
     - Porodice
 - [31] Hoce li kompanija biti porodicna ili ne, zavisi od dece, a koliko ce se uspesno odvijati proces prelaska sa prve na druge generaciju zavisi od osnivaca.
-- [32] SMANJIVANJE RIZIKA
+- [32] Smanjivanje Rizika
   - (kompleksnost porodice) + (kompleksnost biznisa) - (4 pripreme) = (rizik odrzivosti porodicne kompanije)
 ## Pripremiti Naslednike
 - Svi mladi ljudi imaju stotinu mogucnosti, deca osnivaca stotinu i jednu
@@ -44,7 +44,7 @@
 - [39] Naslednici imaju pravo na svoj zivot i svoj izbor.
 - [40] Vlasnici nedovoljno razgovaraju sa svojom decom i o njihovim i o svojim planovima, zeljama, problemima
 - [41] Pripremu naslednika se dele na dva dela: tokom skolvanje (formalnog obrazovanja) i posle zavrsetak formalnog obrazovanja.
-  - Tokom formalnog obrazovanija
+  - [51] Tokom formalnog obrazovanija
     1. Pravovremeno angazovanje na poslu uz adekvratnu nagradu
        - angazman i primereno nagrade
        - sajmovi i sluzbenia putovanja
@@ -60,7 +60,18 @@
     6. Umereno prikazivanje bogatstva
        - Deca razumeju da nova ni je cilj, vec je sredstvo za postizanje vecihciljava.
   - [45] Posle zavrsetke formalnog obrazovanja
+    1. **Sticanje radnog iskustva u nekoj drugi kompaniji**
+       - Kompanija koja e obavezno na visem stepenu organizacionog razvoja nego njihova porodica. (kompanija negde u inostranstvu)
+       - "nulti savet" pustiti ih da sami biraju svoj put.
+    2. Proci sto vise radnih mesta u kompaniji
+       - U skladiste je bio dok se skolovao i studirao
+       - Posebno je vazno pravilo izabrati mentora koji se nece ulizivacki odnositi prema "pripravniku plae krvi".
+         - Mentor je most koji moze da poveze ove dve osobe (Osnivac i Nalsednik) i situacijama kada su njihove stavovi prilicno udaljeni.
+       - Ako naslednik se sprema za generalni direktor potrebno e da pomine povekje pozicii vertikalno i horizontalno.
+  
 
+ 
+      
    
    
  
