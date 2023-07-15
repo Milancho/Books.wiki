@@ -12,6 +12,15 @@
     - Italijanskim (Cosa Nostra), deca dal su bila onakva ili ovakva se nasa pa ce one zato naslediti i vlasnistvo i rukovodenje kompanijom.
     - Nemackim - pretpostavka da bi deca dobili priliku da bude generalni direktori podrazumeva da moraju da budu najbolji od kandidata koji se prijave na konkurs.
   - Treci model, u semjama u tranzicii - "Sta bude bice" 
-
-
-
+- [23] "Srecno" jer je rec o oziljnom i teskom poslu. Osnivaci i naslednici  - SRECNO!
+## Eto nama i porodicnih kompanija
+- [25] Problemi so koi se soocuva porodicna kompanija:
+  - prvo: postoi li zainteresiran i kompetenten naslednik?
+  - vtoro: postoi li spremnost i odluka osnivaca da prepusti kontrolu i vodjenje kompanija?
+- [26] **Porodicna kompanija** predstavuva poim kojim se opisuje **uklucenost clenova porodice u upravljanje i/ili rukuvodjenje kompanijjo** , ostvaruvanje profit kroz obavljanje odredjene aktivnosti.
+- [27] Uspeh porodicne kompanije zavisi od **uspesnog prenosa na iduce generaciju**
+- [28] Razlia pomegju upravljanja kapitalom kompanije i rukuvodjenja kompanijom
+  - Vlasnici upravljaju kapitalom a menadzeri rukovode kompanijom.
+  - Osnivaci su i vlasnici i rukovodioci.
+- [28] _Nasleduvanje vlasnistvo - upravljavanje kapitalom i nasleduvanje u vodjenje poslovanja kompanije._
+      
