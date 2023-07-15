@@ -11,6 +11,7 @@
   - [21] Jedan se naziva poridica na prvo mesto (italijanskim) a drugi biznis na prvom mesto (nemackim).
     - Italijanskim (Cosa Nostra), deca dal su bila onakva ili ovakva se nasa pa ce one zato naslediti i vlasnistvo i rukovodenje kompanijom.
     - Nemackim - pretpostavka da bi deca dobili priliku da bude generalni direktori podrazumeva da moraju da budu najbolji od kandidata koji se prijave na konkurs.
+  - Treci model, u semjama u tranzicii - "Sta bude bice" 
 
 
 
