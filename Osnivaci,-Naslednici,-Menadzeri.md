@@ -53,5 +53,14 @@
     3. Obavezno ucenje stranih jezika
        - barem dva.
     4. Razvoj drugih vestina koje ce doprineti prosirivanju vidika i podizavanje nivoa opste kulture
-    - Sport, putuvanje ...
-  - 
+       - Sport, putuvanje ...
+    5. Sto pre omogucite osamostaljenje
+       - Nekolku nedelja kampovanje u inostranstvu
+       - stidaranje i unistranstvu   
+    6. Umereno prikazivanje bogatstva
+       - Deca razumeju da nova ni je cilj, vec je sredstvo za postizanje vecihciljava.
+  - [45] Posle zavrsetke formalnog obrazovanja
+
+   
+   
+ 
