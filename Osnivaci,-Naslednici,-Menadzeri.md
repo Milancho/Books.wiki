@@ -68,6 +68,11 @@
        - Posebno je vazno pravilo izabrati mentora koji se nece ulizivacki odnositi prema "pripravniku plae krvi".
          - Mentor je most koji moze da poveze ove dve osobe (Osnivac i Nalsednik) i situacijama kada su njihove stavovi prilicno udaljeni.
        - Ako naslednik se sprema za generalni direktor potrebno e da pomine povekje pozicii vertikalno i horizontalno.
+    3. Kontinuirano obrazovanie
+       - Strucno obrazovanie: nova tehnologija, nova konkurencija.
+       - Menadzersko: Planiranje, izveztuvanje, delegiranje, rad s ljudima, resavanje konflikta ...
+    4. Ista pravila kao i za sve ostale zaposlene 
+     
   
 
  
