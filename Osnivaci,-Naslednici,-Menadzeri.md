@@ -41,3 +41,17 @@
 ### Sta se desava?
 - [37] "s obzirom da je moj tata mocan a ja sam njegov sin/cerka onda sam mocan i ja". Trziste bas briga kako se neko preziva i ko je - trziste zeli najbolji proizvod ili usluga za najbolju cenu.
 - ### A sta ciniti?
+- [39] Naslednici imaju pravo na svoj zivot i svoj izbor.
+- [40] Vlasnici nedovoljno razgovaraju sa svojom decom i o njihovim i o svojim planovima, zeljama, problemima
+- [41] Pripremu naslednika se dele na dva dela: tokom skolvanje (formalnog obrazovanja) i posle zavrsetak formalnog obrazovanja.
+  - Tokom formalnog obrazovanija
+    1. Pravovremeno angazovanje na poslu uz adekvratnu nagradu
+       - angazman i primereno nagrade
+       - sajmovi i sluzbenia putovanja
+    2. Podrska sticanju odgovarajuceg formalnog obrazovanja
+       - Uloziti maksimalno u obrazovanje deca
+    3. Obavezno ucenje stranih jezika
+       - barem dva.
+    4. Razvoj drugih vestina koje ce doprineti prosirivanju vidika i podizavanje nivoa opste kulture
+    - Sport, putuvanje ...
+  - 
