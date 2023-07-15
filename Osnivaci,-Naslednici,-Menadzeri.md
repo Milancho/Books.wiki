@@ -23,4 +23,13 @@
   - Vlasnici upravljaju kapitalom a menadzeri rukovode kompanijom.
   - Osnivaci su i vlasnici i rukovodioci.
 - [28] _Nasleduvanje vlasnistvo - upravljavanje kapitalom i nasleduvanje u vodjenje poslovanja kompanije._
-      
+- [29] Kako obaviti tranziciju sa jedne generacija u porodicnoj kompaniji na sledecu generaciju:
+  - **[30]** Plan prenosa u porodicnim kompanijama:
+    - Nalsednike
+    - Kompanije
+    - Osnivace
+    - Porodice
+- [31] Hoce li kompanija biti porodicna ili ne, zavisi od dece, a koliko ce se uspesno odvijati proces prelaska sa prve na druge generaciju zavisi od osnivaca.
+- [32] SMANJIVANJE RIZIKA
+  - (kompleksnost porodice) + (kompleksnost biznisa) - (4 pripreme) = (rizik odrzivosti porodicne kompanije)
+## Pripremiti Naslednike
