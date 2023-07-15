@@ -72,7 +72,30 @@
        - Strucno obrazovanie: nova tehnologija, nova konkurencija.
        - Menadzersko: Planiranje, izveztuvanje, delegiranje, rad s ljudima, resavanje konflikta ...
     4. Ista pravila kao i za sve ostale zaposlene 
-     
+    5. [50] Podrzati **profesionalizaciju kompanija** i odvajanje osniva od rukovodjenja
+       - Ne moze svako stvoriti kompaniju, a ne moze je svako ni odrzati.
+       - Da bi se odrzala i razvijala kompanija mora da bude postaljena na drugim temeljima.
+         - Pismen i skolovan menadzer ne vodi kompaniju kao sto ju je vodio osnivac - preduzetnik. Preduzetnik se radza, menagment i liderstvo su zanati koju se uci.
+      - Naslednici imaja obavezu da podrzavaju process profesionalaziacije.
+      - Osnivac je "znanje" vec dokazao chinjenicom postojanja uspesne kompanije u kojoj se naslednik zaposljava. To je nepobitan argument z koji ocigledno nije trebalo znati KPI ili forecast nitu voditi formalnog godisnje razgovore.
+      - Koraci koi se sprovode u multinacionalni kompanijama nece nimalo pomoci kompanija koja prelazi s preduzetnickom na profesionalni nacin vodenje.
+        - Porodicnoj je komapaniji prvo potreban jasan kostur, jasna struktura i podela nadleznosti i vlasti. Kasnije ce docipracenje troskova pa planiranje.
+    6. Hvali pred drugima, ali ne za svaku banalnost; kritikuj u cetiri oka, isklucivo u cetiri oka
+---
+- Jos jedna velika razlika izmedzu osnivaca i naslednika. 
+  - Osnivaci zive da bi radili, deca rade da bi zivela.
+- [54] Prioriteti dece su drugaciji i ona osim u poslu uzivaju i u drugim lepim stvarima koje zivot pruza.  
+- [54] Proresor Baumol deli preduzetnike na:
+  - Produktivne
+    - Stvaraju nove proizvode, otvaraju novi trzista i zaposlavaju
+    - Stvaraju novu vrednost za zajednicu
+    - Produktiven pristap je tezak jer zahteva komptencije koje nije lako usvojite i trazi dugorocan, predan i istrajan rad i mnogu znanja i vestine.
+  - Neproduktivne     
+    - Cuvaju svoju poziciju kroz monopole i oligopole
+  - Destruktivne
+    - Otimaju resurse od drugih i ne biraju sredtsva
+    - unistavaju vrednost
+- [55] Deca osnivaca koja krenu "ocevim stazama" koracace drugim putem koji nije preduzetnicki, vec menadzerski.
   
 
  
