@@ -33,3 +33,11 @@
 - [32] SMANJIVANJE RIZIKA
   - (kompleksnost porodice) + (kompleksnost biznisa) - (4 pripreme) = (rizik odrzivosti porodicne kompanije)
 ## Pripremiti Naslednike
+- Svi mladi ljudi imaju stotinu mogucnosti, deca osnivaca stotinu i jednu
+- Ne ukluciti se u porodicni kompaniju ne znaci biti loso sin ili kjerka
+- Rad preko praznika i bezulovno ozbiljno obrazovanje
+- Pun novcanik ne zvecka
+- Vaspitanje za produkticni doprinos zajednici.
+### Sta se desava?
+- [37] "s obzirom da je moj tata mocan a ja sam njegov sin/cerka onda sam mocan i ja". Trziste bas briga kako se neko preziva i ko je - trziste zeli najbolji proizvod ili usluga za najbolju cenu.
+- ### A sta ciniti?
