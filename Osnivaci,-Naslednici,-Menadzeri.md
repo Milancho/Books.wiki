@@ -136,8 +136,15 @@
   - Potrebno je da je radio u kompaniji koja je na visem stepenu organizacionog razvoja nego sto je porodicna kompanija u koju dolazi.
   - Ukoliko je kompanija uistinu profesionalizovana, ako postoji i postuje se jasno definisana organizaciona struktura, nadleznosti, ovlascena, odgovornosti, budzeti, planovi... onda se menadzer moze i kupiti.
   - Staviti li u podmornicu najboljeg pilota, ona nece leteti. 
-
-
+### A sta ciniti?
+- Profesionalizacija kompanija nije moguca cak i ako se uspostavi jasna organizacija s jasnim odgovornosti, ciljevina i planovima ukoliko ne postoje pismeni menadzeri. Profesionalizacije kompanije isto taka nije moguca ni ako se u nju dovedu profesionalni menadzeri ukoliko nisu uspostavjena jasne pravila igre.
+- Menadjersko opismenjavanje kompanija
+  - [70] Uslovi za odgovornost
+    - Misija
+    - Organizaciona Struktura 
+    - Sistem merenja, izvestavanja i planiranja
+    - Sistem nagradjivanja
+- [70] Uvodzenje sistema odgovornosti
    
 
  
