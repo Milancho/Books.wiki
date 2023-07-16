@@ -95,7 +95,39 @@
     - Otimaju resurse od drugih i ne biraju sredtsva
     - unistavaju vrednost
 - [55] Deca osnivaca koja krenu "ocevim stazama" koracace drugim putem koji nije preduzetnicki, vec menadzerski.
-  
+## Pripremiti Kompanije
+- Cilj pripremiti kompanije je osigurati da kompanija bude odrziva, profitabilna i prenosiva.
+- Od preduzetnistva ka profesionalnom menadzmentu
+- Opismenjavanje preduzaca
+- Menadzersko znanje za dugorocan uspeh
+- Individualno uvodzenje sistema kolektivne odgovornosti
+- Lakse je voleti vodzu nego zakone
+### Sa se desava
+- Da bi se pokrenula kompanije nije potrebno menadzersko znaenje vec preduzetnickih njuh i preduzetnicki dar.
+  - Osnivaci se samonikli i samouki ne znaju menadzerski zanat. Preduzetnik se radja nemoze svako da bude preduzetnik.
+- Preduzetnistvo prema profesionalnom rukovodzenja
+  - Prvi "problem" so oni (osnivaci) i njihova stvarna spremnost da profesionalizuje kompaniju
+  - Drugi problem je da svate da organizaciona promena ne mogu sami.
+  - Treci problem nastaje kad one zeli i kad shvati da to mora u promeni da ukljuci i svoj menadzement.
+- Bermudski Trougao (Rizik  odrzivost kompanije)
+  - Udvaravanje
+    -> flert novorodzenceta
+  - Doba povoja
+    -> smrt
+  - Go-go 
+    -> Osnivaceva zamnka
+  - Adolescencija (Profesionalizacija)
+- Prvoborci u porodicnim kopanijama
+  - Neporodicne menadzere koj su vec u porodicnim kompanijama takozvane prvoborce, podelieni se vo dve grupi:
+    - Dobrovoljce
+      - Tu su one ljude koje je osnivac upoznao u poznatoj "garazi" , koji si ga razumeli kad niko drugi nije, koji su sanjali negovi snove. 
+    - Prvopozivce
+      - Se pojavljuju  kad kompanija ulazi u ranu "Go go" fazu. Potrebni su da bi ispratili nagli rast. Spremni se na uzbedzenje i rad na ostvarenje jasno definisanog strateskoj celja.
+- [63] Profesionalizaciji na kompanijata e makotrpan, bolan i dug proces
+  - Proces u koje resenje ne treba da traze od profesionalnog menadzera, bio on doveden u kompaniju kao spasitelj ili bio placen sa strane. Pred kompanijata se godine u kojima je neophodno i opismenjavanje onih koji nose titule menadzera. Proces u kojem se energija ne trosi samo na trziste vec i na uredzenje unutrasni odnosa.
+  - Ovakvu reorganizaciju vrlo cesto prati pad prodaje sto stvara dodadutnu nervozu. 
+
+   
 
  
       
