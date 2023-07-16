@@ -126,6 +126,17 @@
 - [63] Profesionalizaciji na kompanijata e makotrpan, bolan i dug proces
   - Proces u koje resenje ne treba da traze od profesionalnog menadzera, bio on doveden u kompaniju kao spasitelj ili bio placen sa strane. Pred kompanijata se godine u kojima je neophodno i opismenjavanje onih koji nose titule menadzera. Proces u kojem se energija ne trosi samo na trziste vec i na uredzenje unutrasni odnosa.
   - Ovakvu reorganizaciju vrlo cesto prati pad prodaje sto stvara dodadutnu nervozu. 
+  - Osnivaci "Da smo ovako radili od pocetka nikad ne bismo postigli ovo sto smo postigli". "Da su ovako radili u "garazi" i energija usmeravali na procese, procedeure i izvasteje nikad do njih ne bi bilo nista. A ako ovako nastave, pretvorice se u nista.
+- Sta cu biti s dobrovoljcima i prvopozivcima
+  - Veci je broj prvoborca koji iskoriste sansu i vremenom izrastu u prave profesionalne menadzere.
+  - Osnivaci i prvoborci nespremni da se menjaju ljudski ce se rastati "revolucija jade svoji decu". 
+- Krme u Teheranu
+  - Dali da kupim proesionalno menadzera ili da go razvijam od ovih koje imam?
+- [67] Kada kupiti gotovog menadzera?
+  - Potrebno je da je radio u kompaniji koja je na visem stepenu organizacionog razvoja nego sto je porodicna kompanija u koju dolazi.
+  - Ukoliko je kompanija uistinu profesionalizovana, ako postoji i postuje se jasno definisana organizaciona struktura, nadleznosti, ovlascena, odgovornosti, budzeti, planovi... onda se menadzer moze i kupiti.
+  - Staviti li u podmornicu najboljeg pilota, ona nece leteti. 
+
 
    
 
