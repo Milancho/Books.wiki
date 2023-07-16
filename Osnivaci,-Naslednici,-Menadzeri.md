@@ -168,7 +168,8 @@
     - transferabilna 
   - Formiranje na multifunkcionalni timovi s razlicitih organizacionih nivoa na organizovan nacin omogocice kolektivna kreativnost i kolektivno preduzetnistvo pa ce se taka uspostaviti paralelna struktura.
     - Paralelna struktura ne se zasnova na samoorganizirovanim timovima i nepostavanju hierarhije vec upravo obratno - na jasno definisanim timovima za jasno devinisanim zadacima i ovlastuvanja koe se sprovode kriz hierarhiska struktura.
-  
+- Menadzersko opismenjavanje saradnika
+  - Profesionalizacije svih onih koje nose titulu menadzera  
 
  
       
