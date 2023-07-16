@@ -156,7 +156,19 @@
   - Sleden cekor e definiranje ovlastuvanja, cemu moze doneti odluku a u cemu ne.
   - Za da bide seto ova argumentirano potrebno e sistem merenja, izvestuvanja i planiranja.
   - Jasna organizaciona struktura je nuzna i zbog smanjenja tenzija izmegju osnivaca i nalsednika.
--  
+- Sistem merenja, izvestavanja i planiranje
+  - Da bismo znali koliko odgovorno menadzer obalja svoj zadatak nedostaje da se mere rezultati njegovih aktivnosti, odnosno ostvarenje plana i da se o njima izvestava. Ovako ce sistem osiguravati transparenstnost u organizaciji.
+- [75] Postavljana sistem nagadzivanja
+  - Posledni korak i procesu **organizaionog opismenjavanja** je postavljanje sistem nagradivanja.
+  - Ono sto je bitno jeste da se posle mnogu godina u kojima su se plate isplacivale na osnovu osecaja ili dobre volje osnivaca sada pristupa uspostavljanju jasnog sistema na osnovu merljiva ostvaranja.
+- [76] Depersonalizacija preduzetnicke uloge
+  - Celta za profesionaliziranja na kompanijata se sostoi od tri dela, kompanijata da bude:
+    - odrzliva
+    - profitabilna
+    - transferabilna 
+  - Formiranje na multifunkcionalni timovi s razlicitih organizacionih nivoa na organizovan nacin omogocice kolektivna kreativnost i kolektivno preduzetnistvo pa ce se taka uspostaviti paralelna struktura.
+    - Paralelna struktura ne se zasnova na samoorganizirovanim timovima i nepostavanju hierarhije vec upravo obratno - na jasno definisanim timovima za jasno devinisanim zadacima i ovlastuvanja koe se sprovode kriz hierarhiska struktura.
+  
 
  
       
