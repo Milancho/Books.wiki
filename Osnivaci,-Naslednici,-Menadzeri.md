@@ -145,7 +145,18 @@
     - Sistem merenja, izvestavanja i planiranja
     - Sistem nagradjivanja
 - [70] Uvodzenje sistema odgovornosti
-   
+  -  Da bi se definisala organizaciona struktura potrebno je prethodno definisati jasne strateske usmerenja kompanije, odnosno misiju kompanije kao osnovni upravljacki dokument.
+- [70] Misija kompanije
+  - Misija kompanije je njen osnovni opravljacki dokument i zadatak u kojej smeru ce kopmpanija razvijati u narednom razdoblju.
+  - Vo ovaj proces se vklucuva posirok menadjerski tim, budenje kreativnosti.
+- [72] Organizaciona struktura
+  - Treba da dade odgovor koj nad koj e nadreden i koji su zadaci radnog mesta.
+  - Struktura je prvi predulosv da bi se osnivac oslobodio najoperativnijih zadaca
+  - Nadleznosti prema definiciju predstavljaju skup zadataka koi se obavljaju na odredjenon **radno mesto**
+  - Sleden cekor e definiranje ovlastuvanja, cemu moze doneti odluku a u cemu ne.
+  - Za da bide seto ova argumentirano potrebno e sistem merenja, izvestuvanja i planiranja.
+  - Jasna organizaciona struktura je nuzna i zbog smanjenja tenzija izmegju osnivaca i nalsednika.
+-  
 
  
       
