@@ -40,7 +40,7 @@
 - Vaspitanje za produkticni doprinos zajednici.
 ### Sta se desava?
 - [37] "s obzirom da je moj tata mocan a ja sam njegov sin/cerka onda sam mocan i ja". Trziste bas briga kako se neko preziva i ko je - trziste zeli najbolji proizvod ili usluga za najbolju cenu.
-- ### A sta ciniti?
+### A sta ciniti?
 - [39] Naslednici imaju pravo na svoj zivot i svoj izbor.
 - [40] Vlasnici nedovoljno razgovaraju sa svojom decom i o njihovim i o svojim planovima, zeljama, problemima
 - [41] Pripremu naslednika se dele na dva dela: tokom skolvanje (formalnog obrazovanja) i posle zavrsetak formalnog obrazovanja.
@@ -102,7 +102,7 @@
 - Menadzersko znanje za dugorocan uspeh
 - Individualno uvodzenje sistema kolektivne odgovornosti
 - Lakse je voleti vodzu nego zakone
-### Sa se desava
+### Sta se desava?
 - Da bi se pokrenula kompanije nije potrebno menadzersko znaenje vec preduzetnickih njuh i preduzetnicki dar.
   - Osnivaci se samonikli i samouki ne znaju menadzerski zanat. Preduzetnik se radja nemoze svako da bude preduzetnik.
 - Preduzetnistvo prema profesionalnom rukovodzenja
