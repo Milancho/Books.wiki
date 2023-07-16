@@ -169,7 +169,18 @@
   - Formiranje na multifunkcionalni timovi s razlicitih organizacionih nivoa na organizovan nacin omogocice kolektivna kreativnost i kolektivno preduzetnistvo pa ce se taka uspostaviti paralelna struktura.
     - Paralelna struktura ne se zasnova na samoorganizirovanim timovima i nepostavanju hierarhije vec upravo obratno - na jasno definisanim timovima za jasno devinisanim zadacima i ovlastuvanja koe se sprovode kriz hierarhiska struktura.
 - Menadzersko opismenjavanje saradnika
-  - Profesionalizacije svih onih koje nose titulu menadzera  
+  - Profesionalizacije svih onih koje nose titulu menadzera, dizanje nivou znanja:
+    - stratesko planiranje
+    - osnove delegiranja
+    - budzetiranje
+    - izvestavanje
+    - nagradzivanje
+  - Ako megju desetak prvih saradnika ne postoji nijedan koji ce izrasti u pismenog profesionalnog menadzera, budocnost te organizacije vrlo ja upitna.
+  - Lojaljne operativce koji ne znaju menadzerski zanat i postave ih na celo kompanije, izgube dobrog radnika.
+- Sta radite ako nema menadzera na vidiku
+  - Morate biti spremni da vodite organizaciju jos mnogu godina a paralelno da se donese nekoj mlad koj sto kje go izrastite vo menagjer.
+  - Ako osnivac vise nema snage, neka proda kompaniju.
+## Pripremiti Osnivace 
 
  
       
