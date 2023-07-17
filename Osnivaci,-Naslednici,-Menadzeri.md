@@ -264,7 +264,7 @@
     - Sto pre razdvojiti finansije vaseg preduzeca od vashih licnih finansija.
   - Razgovor partnerima
     - Koliko cemo naredne godine investirati, koliko moramo ostaviti u rezervni fond a koliko mozemo podeliti.
-## jednim listom papira
+## Jednim listom papira
 - Vazno je krenuti s jednim listom papira. Tokom procesa definisanja onog sto smo nazvali politika donasanje odluka, politika nasldavanje, politika zaposlavaje, politika isplata devidenta.
 
 
