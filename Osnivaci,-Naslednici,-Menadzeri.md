@@ -237,7 +237,11 @@
   - Pod kojim uslovima i kako ce se zaposlavati (naslednici, sinovi, kjerki) ... 
   - (Pred)Bracnim ugovor
   - Bice bezvezno i bice mrtvo slovo na papiru ako su prepusavani po nekim sablonima samo da bi ih imali.
-
+- Porodicni forum
+  - Resenje nastalh konflikta i jacenje porodicnok sklada
+  - Svi zainterosavni clenovi
+  - Prva osoba koja mora prisustvovati sastanacima Prodicnog foruma jeste osnivac i on prakticno poziva ostale clanove.
+ 
 
 
 
