@@ -197,6 +197,12 @@
 - Izostanak podrske supruga
 ### Sta ciniti?
 - Klucna osoba za celokupno procesu prenosa poslovanja jedne generacije na druge jeste osnivac.
+- Planiranje izlaska iz operativnog vodenje biznisa
+  - Zajednicki do njegove odluke - so clenovi sledece genracije
+- Naslednici nece biti spremni da vode kompanije kao sto su ih vodili osnivaci
+  - Predustenicki duh i energija so nuzni za pokretanje biznisa.
+  - Obrazovan menadzer (lider kompanije) treba da bi se biznis dalje razvijao.
+- Osnivac pred svega treba da e jasno razdvoju ulogu i finkcuju - **Operativnog upravljavanja od uloge upravljavanja vlasnistvom** 
 
       
    
