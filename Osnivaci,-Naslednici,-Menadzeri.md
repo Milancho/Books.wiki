@@ -241,7 +241,8 @@
   - Resenje nastalh konflikta i jacenje porodicnok sklada
   - Svi zainterosavni clenovi
   - Prva osoba koja mora prisustvovati sastanacima Prodicnog foruma jeste osnivac i on prakticno poziva ostale clanove.
- 
+  - U rad Porodicnog foruma treba da se ukljuci i pamet sa strane i sa iskustvom.
+  - 
 
 
 
