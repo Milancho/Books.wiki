@@ -186,7 +186,7 @@
 - Druga karijera
 - Osnivaci zivi da bi radili, dace rade da bi zivela.
 - Udaljavanje osnivaca od operativnih odluka
-### Sta se desava
+### A Sta se desava
 - Samonikli su oni koji nisu tu samo zbog novca
 - Samonikli niko nije ucio kako se pokrece kompanije.
 - Samonikli ne formiraju vlade, jer vlade ni su stvorili njih
@@ -203,6 +203,21 @@
   - Predustenicki duh i energija so nuzni za pokretanje biznisa.
   - Obrazovan menadzer (lider kompanije) treba da bi se biznis dalje razvijao.
 - Osnivac pred svega treba da e jasno razdvoju ulogu i finkcuju - **Operativnog upravljavanja od uloge upravljavanja vlasnistvom** 
+- Druga karijera
+  - Rano je pre nego sto blize 55 godini.
+  - Svaki osnivac mora da kaze svom nasledniku kada namerava da prestane operativno da vode kompaniju.
+- Proces povlacanje osnivaca
+- Jasno definisana odgovornost
+  - Jasno definisani zadaca i odgovornosti izmedzu osnivaca i naslenika.
+    - Vo sto moze da odluci, do kojeg iznosa finansijskih sredstva
+    - Naslednik odgovara vlasniku kapirala za operativno upravuvanje i rakovodenje so kompanijata (generalni direktor)
+- Jasno definisane informacije
+- Finansijska sigurnost
+  - Rockfeller - "uvek jednu nulu vise od onog sto covek ima". Dakle ko u dzepu ima 100eur dozivljava da bi sa 1000 bio miran.
+- Briga o zdravju
+
+
+
 
       
    
