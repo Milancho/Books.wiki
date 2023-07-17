@@ -181,8 +181,23 @@
   - Morate biti spremni da vodite organizaciju jos mnogu godina a paralelno da se donese nekoj mlad koj sto kje go izrastite vo menagjer.
   - Ako osnivac vise nema snage, neka proda kompaniju.
 ## Pripremiti Osnivace 
+- Plod ljubavi sa samim sobom
+- Iznos za finansijski sigurnost
+- Druga karijera
+- Osnivaci zivi da bi radili, dace rade da bi zivela.
+- Udaljavanje osnivaca od operativnih odluka
+### Sta se desava
+- Samonikli su oni koji nisu tu samo zbog novca
+- Samonikli niko nije ucio kako se pokrece kompanije.
+- Samonikli ne formiraju vlade, jer vlade ni su stvorili njih
+- Osnivacite gi stvaraat kompaniite za niv ne za nivnite deca.
+- Izostanak podrske zaposlenih
+  - Ne se raboti za lojalnost zaposlenih na kompaniji vec o lojalnost osnivaca.
+- Izostanak podrske poslovnih partnera
+- Izostanak podrske supruga
+### Sta ciniti?
+- Klucna osoba za celokupno procesu prenosa poslovanja jedne generacije na druge jeste osnivac.
 
- 
       
    
    
