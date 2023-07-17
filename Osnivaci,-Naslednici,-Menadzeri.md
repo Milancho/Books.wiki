@@ -239,12 +239,32 @@
   - Bice bezvezno i bice mrtvo slovo na papiru ako su prepusavani po nekim sablonima samo da bi ih imali.
 - Porodicni forum
   - Resenje nastalh konflikta i jacenje porodicnok sklada
-  - Svi zainterosavni clenovi
-  - Prva osoba koja mora prisustvovati sastanacima Prodicnog foruma jeste osnivac i on prakticno poziva ostale clanove.
-  - U rad Porodicnog foruma treba da se ukljuci i pamet sa strane i sa iskustvom.
-  - 
-
-
+  - KO - Clanovi Porodicnog foruma
+    - Svi zainterosavni clenovi
+    - Prva osoba koja mora prisustvovati sastanacima Prodicnog foruma jeste osnivac i on prakticno poziva ostale clanove.
+    - U rad Porodicnog foruma treba da se ukljuci i pamet sa strane i sa iskustvom.
+     - Direktno ukljucuvanje "pomoci sa strane e neophodno"
+  - KAKO - Nacin kako se komunicira i donose odluke na Porodicnom forumu 
+    - Unapred definisati teme od koje zavisi idninata na kompanijata
+      - Ne se razgovara za operativni problemi
+    - Postovati vreme 
+    - Odreduvanje administrator za zabeleski
+  - KADA - Terminski plan
+    - Svaka dva ili tri meseci
+  - Sta - Jedan list papira
+    - Osnovne postavke buducnost porodicne kompanije i dokumentovale na "jednom listu papira"
+- Porodicni Biznis
+  - Porodicni biznis siri pojam od porodicne kompanija
+    1. Porodicna kompanija
+    2. Investije, nekretnine
+    3. Akcije na berzu
+    4. Druge kompanije
+- Isplate dividendi
+  - Lekcija o "dva novcanika"
+    - Sto pre razdvojiti finansije vaseg preduzeca od vashih licnih finansija.
+  - Razgovor partnerima
+    - Koliko cemo naredne godine investirati, koliko moramo ostaviti u rezervni fond a koliko mozemo podeliti.
+## Vazno je krenuti s jednim listom papira. Tokom procesa definisanja onog sto smo nazvali politika donasanje odluka, politika nasldavanje, politika zaposlavaje, politika isplata devidenta.
 
 
 
