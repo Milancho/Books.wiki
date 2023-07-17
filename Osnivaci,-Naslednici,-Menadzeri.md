@@ -215,6 +215,31 @@
 - Finansijska sigurnost
   - Rockfeller - "uvek jednu nulu vise od onog sto covek ima". Dakle ko u dzepu ima 100eur dozivljava da bi sa 1000 bio miran.
 - Briga o zdravju
+## Pripremiti Porodice
+- "Znate deco, nije problem kad i koliko ce ko kapitala naslediti" no samo ako naslediti i obraz i posten odnos prema radu, samo ce se tada toj kapital ne samo odrzati nego i uvecati.
+- Zapocnite od jednog lista papiru
+- Ne prepisuvajte gotova resenja, razgovaracu dodzite do svojih
+- Uspostavite Porodicni forum
+- Nepotizam ima svoju cenu
+- Scenario za slucaj promene vlasnicke strukture.
+### Sta se desava
+- Sve ove teme podsecuju osnivaca na testement i cesto se pravdaju da nije u "nasoj kulturi" da se to radi.
+### A sta ciniti?
+- Porodicni ustavi, protokoli
+  - Dokument od nekoliko desetaka do nekoliko stotina stranica.
+    - kad i pod kojim uslovima ko od clenovi porodice moze uklucite u poslovima.
+- Zasto jeden list papira?
+  - Ako su deca mala osnivac ga pise sam, ili vo partnerskim kompanijama pisu suvlasnici.
+- **Imajte na umu**
+  - Jedan list papira sluzi da mirno jedete na porodicnom rucku.
+  - Jedan list papira sluzi da kompanija ostane u dobrim rukama.
+- Jedan list papira dok su deca maloletna
+  - Pod kojim uslovima i kako ce se zaposlavati (naslednici, sinovi, kjerki) ... 
+  - (Pred)Bracnim ugovor
+  - Bice bezvezno i bice mrtvo slovo na papiru ako su prepusavani po nekim sablonima samo da bi ih imali.
+
+
+
 
 
 
