@@ -1,0 +1,1 @@
+_"Good teaching requires courage - the courage to expose one's ignorance as well as insight, to invite contradiction as well as consent, to yield some control In order to empower the group, to evoke other people's lives as well as reveal one's own." - Parker J. Palmer _
